@@ -38,7 +38,7 @@ universe.py (187종목)  ──▶  data_layer.py (yfinance)
 **연구·진단 (실전 매매와 분리)**
 | 파일 | 역할 |
 |---|---|
-| `research_engine.py` | 10년치 과거 이벤트 성과 DB 생성 → [논문 연구](../korea-quant-signal-research)의 원자료 |
+| `research_engine.py` | 10년치 과거 이벤트 성과 DB 생성 → [논문 연구](https://github.com/quanty-sys/korea-quant-signal-research)의 원자료 |
 | `event_diagnostics.py` | 오늘 이벤트가 왜 통과/탈락했는지, 월평균 매수 빈도 진단 |
 | `conditional_event_study.py` | "반응 확인 후 매수" 가설 검증 (플라시보 대비, 기각됨) |
 | `rebalance_schedule_study.py` | 남은 대회 기간의 리밸런싱 횟수·시점 비교 백테스트 |
@@ -68,7 +68,7 @@ universe.py (187종목)  ──▶  data_layer.py (yfinance)
 ## 결과와 회고
 - 대회 최종 수익률 **−13%**
 - 진단 결과 실전 이벤트 대부분이 거래비용 차감 후 기대 순알파 기준을 넘지 못함 → 대회 중 이벤트 매수를 **알림 전용**으로 전환하고 팩터 리밸런싱(주 1회)만 유지
-- 이 결과를 계기로 신호의 유효성을 체계적으로 검증한 것이 [korea-quant-signal-research](../korea-quant-signal-research)
+- 이 결과를 계기로 신호의 유효성을 체계적으로 검증한 것이 [korea-quant-signal-research](https://github.com/quanty-sys/korea-quant-signal-research)
 
 ## 실행 방법 (Google Colab)
 ```python
