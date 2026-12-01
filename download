@@ -1,0 +1,20 @@
+# 비밀 정보 - 절대 업로드 금지
+.env
+secrets*.py
+kis_token_cache.json
+
+# 실행 중 생성되는 상태 파일 (계좌·보유 정보 포함)
+event_positions.json
+seen_events.json
+last_rebalance_date.json
+target_weights_cache.json
+universe_cache.json
+event_regime_stats.json
+
+# 연구 결과물 (용량 큼, 재생성 가능)
+event_outcomes.csv
+conditional_event_study.csv
+*.log
+
+__pycache__/
+.ipynb_checkpoints/
